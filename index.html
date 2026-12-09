@@ -1,0 +1,367 @@
+<!doctype html>
+<html lang="en" class="eye-rest no-motion">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>LEYLA OS — web designer portfolio</title>
+  <meta name="description"
+    content="Leyla Eyvazova, web designer: sites and landing sections designed in Figma and built in Framer, inside a personal operating system from the early 2000s.">
+  <meta property="og:title" content="LEYLA OS — web designer portfolio">
+  <meta property="og:description" content="Framer sites, code components and case studies inside a Windows 98 desktop.">
+  <script>
+    try { if (sessionStorage.getItem('leyla-os:booted-en') || /^#(world|projects|howiwork|about|guestbook|button|contact)$/.test(location.hash)) document.documentElement.classList.add('booted'); } catch (e) { }
+  </script>
+  <link rel="icon"
+    href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 9 8%27 shape-rendering=%27crispEdges%27%3E%3Cpath fill=%27%2334497a%27 d=%27M1 0h3v1h1V0h3v1h1v3H8v1H7v1H6v1H5v1H4V7H3V6H2V5H1V4H0V1h1z%27/%3E%3C/svg%3E">
+  <link rel="preload" href="assets/fonts/tiny5-cyrillic-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/theme.css">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    /* English edition tweaks */
+    @media (max-width: 760px) { #start::after { content: "MENU"; } }
+    .contact .cv-row { margin-top: 4px; }
+  </style>
+  <noscript>
+    <style>
+      #boot,
+      #desktop,
+      #taskbar {
+        display: none !important;
+      }
+
+      body {
+        overflow: auto;
+      }
+    </style>
+  </noscript>
+</head>
+
+<body>
+  <a class="skip" href="#win-projects" data-open="projects">Skip to projects</a>
+  <h1 class="vh">Leyla Eyvazova — web designer portfolio</h1>
+
+  <div id="bg" aria-hidden="true"></div>
+  <div id="sheen" aria-hidden="true"></div>
+  <canvas id="fx" aria-hidden="true"></canvas>
+
+  <!-- ============ WELCOME / LOADING ============ -->
+  <section id="boot" aria-label="Loading LEYLA OS">
+    <div class="boot-card bevel">
+      <div class="boot-head win-bar"><span class="win-title">starting LEYLA OS</span></div>
+      <div class="boot-inner">
+        <p class="glit glit-lav boot-banner">Welcome to my portfolio page</p>
+        <p class="boot-os"><span class="brand">LEYLA OS</span> <span class="boot-ver">(Win98 edition)</span></p>
+        <div class="bar sunken" role="progressbar" aria-label="Loading" aria-valuemin="0" aria-valuemax="100"
+          aria-valuenow="0" id="boot-bar"><span id="boot-fill"></span></div>
+        <p class="boot-status" id="boot-status">Dialing up…</p>
+        <div class="boot-actions">
+          <button class="btn btn-big" id="boot-enter" type="button">Log in ♥</button>
+          <button class="btn btn-alt" id="boot-skip" type="button">→ Straight to projects</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ DESKTOP ============ -->
+  <main id="desktop" aria-label="Desktop">
+
+    <nav class="icons" aria-label="Desktop shortcuts" id="icons"></nav>
+
+    <figure class="portrait" id="portrait">
+      <div class="p-stack">
+        <img class="p-base" src="assets/portrait/suit.webp" alt="me in a black suit and sunglasses, holding a laptop"
+          width="904" height="1500" decoding="async" fetchpriority="high">
+      </div>
+      <figcaption>
+        <button type="button" class="nametag bevel" data-open="about">
+          <span class="nt-name">Leyla</span>
+          <span class="nt-role">web designer</span>
+          <span class="nt-more">About_me.txt ↗</span>
+        </button>
+      </figcaption>
+    </figure>
+
+    <!-- MY WORLD -->
+    <section class="win" id="win-world" aria-labelledby="t-world">
+      <header class="win-bar"><span class="win-ico" data-pix="heart" data-scale="2"></span>
+        <h2 class="win-title" id="t-world">MY_WORLD.EXE</h2><span class="win-btns"></span>
+      </header>
+      <div class="win-body world">
+        <div class="world-hero" aria-hidden="true">
+          <div class="p-stack">
+            <img class="p-base" src="assets/portrait/suit.webp" alt="" width="904" height="1500" loading="lazy">
+          </div>
+        </div>
+        <p class="glit glit-lav world-banner">Welcome to my portfolio page</p>
+        <div class="intro">
+          <p class="glit glit-hot intro-hi">Hi! I'm Leyla</p>
+          <p class="intro-lead">I'm a web designer. I design sites and landing sections in Figma and build them in
+            Framer: custom code components, motion, layouts that hold up on a phone. When a project needs it, I also
+            draw, animate and write the copy.</p>
+        </div>
+        <section class="top-cases" aria-labelledby="t-top">
+          <h3 id="t-top" class="top-h">★ Best cases</h3>
+          <ul class="top-list" id="top-list"></ul>
+        </section>
+        <div class="row-btns">
+          <button class="btn btn-big" type="button" data-open="projects">▶ All projects</button>
+          <button class="btn btn-alt" type="button" data-open="howiwork">✓ How I work</button>
+          <button class="btn btn-alt" type="button" data-open="guestbook">✎ Sign the guestbook</button>
+        </div>
+        <p class="intro-fun">My little home page with the spirit of the early-2000s web. This is the Windows 98
+          edition: no glitter, I promise.</p>
+
+        <div class="divider" data-divider="heart,star,flower,star"></div>
+        <div class="shortcut-grid" id="shortcut-grid" aria-label="All sections"></div>
+      </div>
+      <footer class="win-status" id="world-status"></footer>
+    </section>
+
+    <!-- PROJECTS ARCHIVE -->
+    <section class="win" id="win-projects" aria-labelledby="t-projects">
+      <header class="win-bar"><span class="win-ico" data-pix="folder" data-scale="2"></span>
+        <h2 class="win-title" id="t-projects">PROJECTS.DIR</h2><span class="win-btns"></span>
+      </header>
+      <div class="win-body no-pad">
+        <div class="explorer">
+          <div class="ex-toolbar">
+            <div class="ex-addr sunken" aria-hidden="true"><span data-pix="folder" data-scale="2"></span>
+              C:\LEYLA\PROJECTS\</div>
+            <div class="ex-filter" id="proj-filter" role="group" aria-label="Filter projects"></div>
+          </div>
+          <ol class="ex-list" id="proj-list" aria-label="Projects"></ol>
+        </div>
+      </div>
+      <footer class="win-status" id="proj-status">loading folders…</footer>
+    </section>
+
+    <!-- HOW I WORK -->
+    <section class="win" id="win-howiwork" aria-labelledby="t-howiwork">
+      <header class="win-bar"><span class="win-ico" data-pix="check" data-scale="2"></span>
+        <h2 class="win-title" id="t-howiwork">HOW_I_WORK.TXT</h2><span class="win-btns"></span>
+      </header>
+      <div class="win-body hiw">
+        <ol class="hiw-steps">
+          <li><b>I get to the point of the task</b><span>why we're doing this at all: what the business needs and what
+              should hook the visitor</span></li>
+          <li><b>I give honest deadlines</b><span>I estimate the work and keep to the date, and if the input changes, I
+              say so right away, not on delivery day</span></li>
+          <li><b>I show the process step by step</b><span>moodboard, draft and build, one after another, so we correct
+              course early instead of redoing everything at the end</span></li>
+          <li><b>I ship it and stay around</b><span>I set things up so you can edit content without me, and connect
+              analytics to see the result</span></li>
+        </ol>
+        <figure class="hiw-meme">
+          <img src="assets/easter/alo-office.webp" alt="Meme: a woman answering an office phone" loading="lazy">
+        </figure>
+        <p class="hiw-team"><b>Team experience:</b> ran an editorial team of 15 authors and illustrators at
+          remusik.org, designed and built client interfaces with developers at 5DHUB, and took 2nd place at a design
+          and frontend hackathon.</p>
+        <p class="hiw-link">See this process on a real project: <a href="work/artem-nazarov.html">the Artem Nazarov
+            Reads case ↗</a></p>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="win" id="win-about" aria-labelledby="t-about">
+      <header class="win-bar"><span class="win-ico" data-pix="flower" data-scale="2"></span>
+        <h2 class="win-title" id="t-about">ABOUT_ME.TXT</h2><span class="win-btns"></span>
+      </header>
+      <div class="win-body about">
+        <figure class="about-photo">
+          <img src="assets/photos/memeexcel.jpg" alt="a meme" width="800" height="1000" loading="lazy">
+        </figure>
+        <div class="about-text">
+          <h3>Leyla Eyvazova</h3>
+          <p class="sub">Web designer · Figma + Framer</p>
+          <p>I take a site from moodboard to launch: concept, layout, motion, and a working build in Framer, so the
+            design and the code don't drift apart.</p>
+          <p>I studied art history and ran an online music magazine before I moved into web design, so I care about
+            how a page reads, not only how it looks. I love clean typography, small details from the old web and
+            animation that has a reason to be there.</p>
+          <p>I write code together with an AI assistant (Claude): I set the task, check the result, and polish layout,
+            responsiveness and motion myself.</p>
+          <h4>My toolkit</h4>
+          <ul class="tags">
+            <li>Figma</li>
+            <li>Framer</li>
+            <li>React / TypeScript</li>
+            <li>Framer Motion</li>
+            <li>HTML / CSS / JS</li>
+            <li>Photoshop</li>
+            <li>Illustrator</li>
+            <li>After Effects</li>
+          </ul>
+          <div class="row-btns">
+            <button class="btn" type="button" data-open="projects">See my work</button>
+            <a class="btn btn-alt" href="Leyla_Eyvazova_CV.pdf" target="_blank" rel="noopener">CV (PDF) ↗</a>
+            <button class="btn btn-alt" type="button" data-open="contact">Write to me</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GUESTBOOK -->
+    <section class="win" id="win-guestbook" aria-labelledby="t-guestbook">
+      <header class="win-bar"><span class="win-ico" data-pix="book" data-scale="2"></span>
+        <h2 class="win-title" id="t-guestbook">GUESTBOOK.LOG</h2><span class="win-btns"></span>
+      </header>
+      <div class="win-body gb">
+        <div class="gb-head">
+          <div class="gb-title" aria-hidden="true">Guestbook</div>
+          <p class="gb-welcome glit glit-hot">Hiii!</p>
+          <p>Leave a message...</p>
+          <div class="divider" data-divider="heart,star,heart,flower,heart"></div>
+          <p class="gb-links">[ <a href="#gb-form" data-gb="form">Sign it</a> ] [ <a href="#gb-table"
+              data-gb="list">Read comments</a> ] [ <a href="#win-contact" data-open="contact">E-mail</a> ]</p>
+        </div>
+
+        <p class="notice" role="note"><b>Spoiler:</b> the <span class="tag-demo">DEMO</span> entries are just for
+          looks, and your comment is seen only by you and your browser. The real server is on vacation.</p>
+
+        <table class="gb-table" id="gb-table">
+          <caption class="vh">Guestbook entries</caption>
+          <thead>
+            <tr>
+              <th scope="col"><span class="vh">Avatar</span></th>
+              <th scope="col">Nick</th>
+              <th scope="col">When</th>
+              <th scope="col">Comment</th>
+            </tr>
+          </thead>
+          <tbody id="gb-rows"></tbody>
+        </table>
+
+        <div class="divider" data-divider="star,heart,star,heart,star"></div>
+
+        <form class="gb-form" id="gb-form" novalidate>
+          <h3>✎ Leave a comment <span class="tag-local">only you see it</span></h3>
+          <div class="field">
+            <label for="gb-name">Your nickname</label>
+            <input id="gb-name" name="name" type="text" maxlength="24" autocomplete="nickname"
+              aria-describedby="gb-name-err" required>
+            <p class="err" id="gb-name-err"></p>
+          </div>
+          <fieldset class="field icons-pick">
+            <legend>Pick an icon</legend>
+            <label><input type="radio" name="icon" value="heart" checked><span data-pix="heart"
+                data-scale="3"></span><span class="vh">heart</span></label>
+            <label><input type="radio" name="icon" value="star"><span data-pix="star" data-scale="3"></span><span
+                class="vh">star</span></label>
+            <label><input type="radio" name="icon" value="flower"><span data-pix="flower" data-scale="3"></span><span
+                class="vh">flower</span></label>
+            <label><input type="radio" name="icon" value="butterfly"><span data-pix="butterfly"
+                data-scale="3"></span><span class="vh">butterfly</span></label>
+          </fieldset>
+          <div class="field">
+            <label for="gb-msg">Message <span class="count" id="gb-count">0/140</span></label>
+            <textarea id="gb-msg" name="message" rows="3" maxlength="140" aria-describedby="gb-msg-err"
+              required></textarea>
+            <p class="err" id="gb-msg-err"></p>
+          </div>
+          <button class="btn btn-big" type="submit">Post it ♥</button>
+          <p class="form-status" id="gb-status" role="status"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- MY BUTTON -->
+    <section class="win" id="win-button" aria-labelledby="t-button">
+      <header class="win-bar"><span class="win-ico" data-pix="star" data-scale="2"></span>
+        <h2 class="win-title" id="t-button">LINK_EXCHANGE!</h2><span class="win-btns"></span>
+      </header>
+      <div class="win-body btn-win">
+        <p>Want to put my banner on your blog? Grab my very own 88×31 button.</p>
+        <div class="btn-stage">
+          <a id="my-button-link" href="./" class="btn88-link" aria-label="Leyla — portfolio (88 by 31 button)">
+            <img id="my-button-img" data-gif class="btn88" src="assets/leyla-button-88x31.gif" alt="LEYLA.EXE"
+              width="88" height="31">
+          </a>
+          <a href="./" class="btn88-link big" tabindex="-1" aria-hidden="true">
+            <img data-gif class="btn88" src="assets/leyla-button-88x31.gif" alt="" width="88" height="31">
+          </a>
+        </div>
+        <label for="embed-code" class="lbl">HTML code for your site:</label>
+        <textarea id="embed-code" class="code" rows="4" readonly spellcheck="false"></textarea>
+        <div class="row-btns">
+          <button class="btn" type="button" id="copy-embed">Copy code</button>
+          <span class="form-status" id="copy-status" role="status"></span>
+        </div>
+        <p class="notice" id="url-note" role="note"></p>
+        <p class="small">Save the image: <a id="dl-banner" href="assets/leyla-button-88x31.gif"
+            download>leyla-button-88x31.gif</a> (88 × 31 px, animated GIF)</p>
+      </div>
+      <footer class="win-status"></footer>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="win" id="win-contact" aria-labelledby="t-contact">
+      <header class="win-bar"><span class="win-ico" data-pix="mail" data-scale="2"></span>
+        <h2 class="win-title" id="t-contact">CONTACT.EXE</h2><span class="win-btns"></span>
+      </header>
+      <div class="win-body contact">
+        <p>Got a project, a dream job or just want to talk layouts? Drop me a line.</p>
+        <p id="contact-tg" class="row-btns"></p>
+        <p class="row-btns cv-row"><a class="btn btn-alt" href="Leyla_Eyvazova_CV.pdf" target="_blank"
+            rel="noopener">CV (PDF) ↗</a></p>
+        <div id="contact-live" hidden>
+          <form id="contact-form" novalidate>
+            <div class="field"><label for="c-name">What's your name?</label><input id="c-name" type="text"
+                autocomplete="name"></div>
+            <div class="field"><label for="c-msg">What's it about?</label><textarea id="c-msg" rows="4"></textarea>
+              <p class="err" id="c-err"></p>
+            </div>
+            <button class="btn btn-big" type="submit">Send a letter ✉</button>
+          </form>
+          <p class="small">Or write directly: <a id="c-mail" href="#"></a></p>
+        </div>
+        <p class="notice" id="contact-missing" role="note"><b>Local only:</b> no e-mail yet. Add <code>EMAIL</code>
+          to <code>data/site.js</code>.</p>
+        <ul class="link-list" id="link-list"></ul>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ TASKBAR ============ -->
+  <footer id="taskbar">
+    <button id="start" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="startmenu"><span
+        data-pix="heart" data-scale="2" aria-hidden="true"></span> <span class="start-txt">LEYLA</span></button>
+    <div id="tasks" aria-label="Open windows"></div>
+
+    <nav id="mnav" aria-label="Quick links">
+      <button type="button" data-open="world"><span data-pix="heart" data-scale="2"
+          aria-hidden="true"></span>Home</button>
+      <button type="button" data-open="projects"><span data-pix="folder" data-scale="2"
+          aria-hidden="true"></span>Projects</button>
+      <button type="button" data-open="guestbook"><span data-pix="book" data-scale="2"
+          aria-hidden="true"></span>Guestbook</button>
+    </nav>
+
+    <div id="tray">
+      <time id="clock" aria-label="Local time"></time>
+    </div>
+  </footer>
+
+  <div id="startmenu" role="menu" aria-label="LEYLA OS menu" hidden></div>
+
+  <noscript>
+    <div class="nojs">
+      <h2>LEYLA OS runs on JavaScript</h2>
+      <p>Without it the desktop won't open, but the cases are available directly:</p>
+      <ul>
+        <li><a href="work/artem-nazarov.html">Artem Nazarov Reads</a></li>
+        <li><a href="work/paradai.html">Paradai</a></li>
+        <li><a href="work/sonya-eyvazova.html">Sonya Eyvazova: actress portfolio</a></li>
+      </ul>
+      <p><a href="Leyla_Eyvazova_CV.pdf">CV (PDF)</a></p>
+    </div>
+  </noscript>
+
+  <script src="data/site.js"></script>
+  <script src="data/projects.js"></script>
+  <script src="js/mode.js"></script>
+  <script src="app.js"></script>
+</body>
+
+</html>

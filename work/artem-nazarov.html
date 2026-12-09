@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en" class="eye-rest no-motion">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Artem Nazarov Reads — case study</title>
+  <meta name="description" content="A site for an audiobook narrator and his YouTube channel. The audience is 40+, so the guiding rule is: familiar beats trendy.">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Artem Nazarov Reads — a case from Leyla's portfolio">
+  <meta property="og:description" content="A site for an audiobook narrator and his YouTube channel. The audience is 40+, so the guiding rule is: familiar beats trendy.">
+  <link rel="icon"
+    href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 9 8%27 shape-rendering=%27crispEdges%27%3E%3Cpath fill=%27%2334497a%27 d=%27M1 0h3v1h1V0h3v1h1v3H8v1H7v1H6v1H5v1H4V7H3V6H2V5H1V4H0V1h1z%27/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="../css/theme.css">
+  <link rel="stylesheet" href="../css/case.css">
+  <style>@media (max-width: 640px) { .case-top .back::after { content: "Projects"; } }</style>
+</head>
+
+<body class="case layout-editorial" style="--accent:#E7B7A6;--accent-ink:#20272b">
+  <a class="skip" href="#main">Skip to the case</a>
+  <div id="bg" aria-hidden="true"></div>
+
+  <header class="case-top">
+    <a class="btn btn-ghost back" href="../index.html#projects">← <span>Projects</span></a>
+    <p class="crumbs" aria-hidden="true">C:\LEYLA\PROJECTS\NAZAROV.HTML</p>
+  </header>
+
+  <main id="main" class="case-win bevel">
+    <div class="win-bar">
+      <span class="win-ico"><svg viewBox="0 0 10 7" width="20" height="14" aria-hidden="true" focusable="false"
+          shape-rendering="crispEdges">
+          <path fill="#5b2a86" d="M0 0h4v1h6v6H0z" />
+          <path fill="#ff8ac9" d="M1 1h3v1H1z" />
+          <path fill="#ffd1ec" d="M1 2h8v4H1z" />
+        </svg></span>
+      <span class="win-title">NAZAROV.HTML — LEYLA OS</span>
+      <span class="win-btns"><span class="wbtn" aria-hidden="true">_</span><span class="wbtn"
+          aria-hidden="true">□</span><a class="wbtn" href="../index.html#projects"
+          aria-label="Close the case and go back to projects">×</a></span>
+    </div>
+
+    <article class="case-body">
+      <header class="hero">
+        <div class="hero-text">
+          <p class="eyebrow">№ 001. NAZAROV.HTML</p>
+          <h1>Artem Nazarov Reads</h1>
+          <p class="tagline">A site for a YouTube project about books and audiobooks</p>
+          <div class="badges"><span class="badge t-client">Client project</span><span class="badge s-live">Live</span></div>
+          <dl class="facts">
+            <div>
+              <dt>Role</dt>
+              <dd>Design + Framer code</dd>
+            </div>
+            <div>
+              <dt>Tools</dt>
+              <dd>Framer, React, TypeScript, YouTube Data API v3, SoundCloud</dd>
+            </div>
+          </dl>
+          <div class="cta">
+            <a class="btn btn-big" href="https://artem-nazarov.framer.website/" target="_blank" rel="noopener">Live site ↗ <span class="vh">(new tab)</span></a>
+          </div>
+        </div>
+        <div class="hero-media">
+          <figure class="shot dev-desktop">
+            <a class="zoom" href="../assets/projects/artem-nazarov/hero.webp" aria-label="Open large: Home screen of the Artem Nazarov Reads site"><span class="dev-frame"><img
+                  src="../assets/projects/artem-nazarov/hero.webp" alt="Home screen of the Artem Nazarov Reads site" width="1440" height="900" loading="lazy" decoding="async"></span></a>
+          </figure>
+        </div>
+      </header>
+
+      <section class="cs" id="context" aria-labelledby="context-h">
+        <h2 id="context-h"><span class="cs-n">01</span> Context and goals</h2>
+        <p>Artem Nazarov Reads is a YouTube project about books and audiobooks, channel @ArtNazarovBooks. The site interface is in Russian.</p>
+        <p>The core audience is Russian-speaking people around 40+, most of them living abroad. They value clarity and familiar patterns more than design trends.</p>
+        <p>The site works as a bridge between YouTube and paid platforms: a viewer sees the latest episodes, can listen to a book right on the page, and gets to Boosty, Patreon or Sponsr in one click.</p>
+        <p>The site launched on 16 September 2026. In the first month after launch the channel grew by about 1,000 subscribers and got 20 new supporters on Boosty. How many of them came through the site isn’t tracked separately yet.</p>
+      </section>
+
+      <section class="cs" id="challenge" aria-labelledby="challenge-h">
+        <h2 id="challenge-h"><span class="cs-n">02</span> Challenge</h2>
+        <p>Make the site modern without making it unfamiliar: no heavy motion, no WebGL, no scroll-jacking.</p>
+      </section>
+
+      <section class="cs" id="concept" aria-labelledby="concept-h">
+        <h2 id="concept-h"><span class="cs-n">03</span> Concept and visual style</h2>
+        <p>The principle: design for habit, not for trends. The modern feel comes from typography, composition and photography.</p>
+        <p>A dark editorial system: graphite backgrounds, dusty rose as the only accent, no shadows, and a soft easeOutExpo easing.</p>
+        <h3>Colour</h3>
+        <ul class="swatches">
+          <li><i style="background:#2D2D2D"></i><b>Graphite</b><span>#2D2D2D — background</span></li>
+          <li><i style="background:#343434"></i><b>Dark graphite</b><span>#343434 — surfaces</span></li>
+          <li><i style="background:#E7B7A6"></i><b>Dusty rose</b><span>#E7B7A6 — accent</span></li>
+        </ul>
+        <h3>Type</h3>
+        <ul class="fonts">
+          <li><span class="f-spec" style="font-family:'SpecFraunces',serif" aria-hidden="true">Aa Bb 123</span><b>Fraunces</b><span>serif</span></li>
+          <li><span class="f-spec" style="font-family:'SpecManrope',serif" aria-hidden="true">Aa Bb 123</span><b>Manrope</b><span>sans-serif</span></li>
+          <li><span class="f-spec" style="font-family:'SpecPlex',serif" aria-hidden="true">Aa Bb 123</span><b>IBM Plex Mono</b><span>monospace</span></li>
+        </ul>
+      </section>
+
+      <section class="cs" id="ux" aria-labelledby="ux-h">
+        <h2 id="ux-h"><span class="cs-n">04</span> Key UX/UI decisions</h2>
+        <ol class="ux">
+          <li>
+            <h3>New episodes arrive on their own</h3>
+            <p>The LatestEpisodes block pulls new videos through the YouTube Data API v3, so the site never goes stale without manual edits.</p>
+          </li>
+          <li>
+            <h3>Searchable catalog</h3>
+            <p>BooksCatalog is a grid of books with search and an overlay card for each book, with links to the platforms.</p>
+          </li>
+          <li>
+            <h3>Listen right on the site</h3>
+            <p>Audiobooks from SoundCloud are embedded in the page, so there’s no need to leave for another platform.</p>
+          </li>
+          <li>
+            <h3>Support the project</h3>
+            <p>Separate components for subscriptions and donations; payment options open on click.</p>
+          </li>
+        </ol>
+      </section>
+
+      <section class="cs" id="screens" aria-labelledby="screens-h">
+        <h2 id="screens-h"><span class="cs-n">05</span> Screens and responsive layout</h2>
+        <div class="gallery g-editorial">
+          <figure class="shot dev-desktop" style="--span:6">
+            <a class="zoom" href="../assets/projects/artem-nazarov/about.webp" aria-label="Open large: Welcome and channel stats"><span class="dev-frame"><img
+                  src="../assets/projects/artem-nazarov/about.webp" alt="Welcome and channel stats" width="1440" height="900" loading="lazy" decoding="async"></span></a>
+            <figcaption>Introduction and channel stats</figcaption>
+          </figure>
+          <figure class="shot dev-desktop" style="--span:6">
+            <a class="zoom" href="../assets/projects/artem-nazarov/episodes.webp" aria-label="Open large: “New on the channel” block with episodes"><span class="dev-frame"><img
+                  src="../assets/projects/artem-nazarov/episodes.webp" alt="“New on the channel” block with episodes" width="1440" height="900" loading="lazy" decoding="async"></span></a>
+            <figcaption>Marquee and fresh episodes that load on their own</figcaption>
+          </figure>
+          <figure class="shot dev-desktop" style="--span:6">
+            <a class="zoom" href="../assets/projects/artem-nazarov/story.webp" aria-label="Open large: About the project: black-and-white photo and text"><span class="dev-frame"><img
+                  src="../assets/projects/artem-nazarov/story.webp" alt="About the project: black-and-white photo and text" width="1440" height="900" loading="lazy" decoding="async"></span></a>
+            <figcaption>About the project</figcaption>
+          </figure>
+          <figure class="shot dev-desktop" style="--span:6">
+            <a class="zoom" href="../assets/projects/artem-nazarov/support.webp" aria-label="Open large: Subscription block: Boosty, Telegram, Patreon, Sponsr"><span class="dev-frame"><img
+                  src="../assets/projects/artem-nazarov/support.webp" alt="Subscription block: Boosty, Telegram, Patreon, Sponsr" width="1440" height="900" loading="lazy" decoding="async"></span></a>
+            <figcaption>Support the project in one click</figcaption>
+          </figure>
+          <figure class="shot dev-desktop" style="--span:8">
+            <a class="zoom" href="../assets/projects/artem-nazarov/footer.webp" aria-label="Open large: “Support the project” block and footer"><span class="dev-frame"><img
+                  src="../assets/projects/artem-nazarov/footer.webp" alt="“Support the project” block and footer" width="1440" height="900" loading="lazy" decoding="async"></span></a>
+            <figcaption>Support block and footer</figcaption>
+          </figure>
+          <figure class="shot dev-mobile" style="--span:4">
+            <a class="zoom" href="../assets/projects/artem-nazarov/mobile.webp" aria-label="Open large: Home screen on a phone"><span class="dev-frame"><img
+                  src="../assets/projects/artem-nazarov/mobile.webp" alt="Home screen on a phone" width="390" height="844" loading="lazy" decoding="async"></span></a>
+            <figcaption>Phone</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="cs" id="build" aria-labelledby="build-h">
+        <h2 id="build-h"><span class="cs-n">06</span> Build</h2>
+        <ul class="impl">
+          <li>Framer code components in React and TypeScript: LatestEpisodes, BooksCatalog, SoundCloudAudiobooks, SubscribeLinks, SupportProject and more.</li>
+          <li>Platform links and book metadata live in property controls, so the client edits the catalog without code.</li>
+          <li>Responsive breakpoints via a scoped &lt;style&gt; inside each component.</li>
+          <li>In the Framer editor the components don’t call the API, to save the quota.</li>
+        </ul>
+      </section>
+    </article>
+
+    <nav class="case-nav" aria-label="Other projects">
+      <a class="cn prev" href="sonya-eyvazova.html" rel="prev"><span class="cn-k">← Previous</span><span class="cn-t">Sonya Eyvazova</span></a>
+      <a class="cn all" href="../index.html#projects"><span class="cn-k">PROJECTS.DIR</span><span class="cn-t">All projects</span></a>
+      <a class="cn next" href="paradai.html" rel="next"><span class="cn-k">Next →</span><span class="cn-t">Paradai</span></a>
+    </nav>
+    <footer class="win-status">NAZAROV.HTML: 6 sections</footer>
+  </main>
+
+  <dialog class="lightbox" aria-label="Image viewer"><button type="button" class="wbtn lb-close"
+      aria-label="Close">×</button><img alt=""></dialog>
+  <script src="../js/mode.js"></script>
+  <script src="../js/case.js"></script>
+</body>
+
+</html>

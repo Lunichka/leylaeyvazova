@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en" class="eye-rest no-motion">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Paradai — case study</title>
+  <meta name="description" content="Custom Framer code components for a craft chocolate brand: product gallery, bonbon box builder, slide-out cart and scroll animation for the brand story.">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Paradai — a case from Leyla's portfolio">
+  <meta property="og:description" content="Custom Framer code components for a craft chocolate brand: product gallery, bonbon box builder, slide-out cart and scroll animation for the brand story.">
+  <link rel="icon"
+    href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 9 8%27 shape-rendering=%27crispEdges%27%3E%3Cpath fill=%27%2334497a%27 d=%27M1 0h3v1h1V0h3v1h1v3H8v1H7v1H6v1H5v1H4V7H3V6H2V5H1V4H0V1h1z%27/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="../css/theme.css">
+  <link rel="stylesheet" href="../css/case.css">
+  <style>@media (max-width: 640px) { .case-top .back::after { content: "Projects"; } }</style>
+</head>
+
+<body class="case layout-product" style="--accent:#8A5A3C;--accent-ink:#ffffff">
+  <a class="skip" href="#main">Skip to the case</a>
+  <div id="bg" aria-hidden="true"></div>
+
+  <header class="case-top">
+    <a class="btn btn-ghost back" href="../index.html#projects">← <span>Projects</span></a>
+    <p class="crumbs" aria-hidden="true">C:\LEYLA\PROJECTS\PARADAI.HTML</p>
+  </header>
+
+  <main id="main" class="case-win bevel">
+    <div class="win-bar">
+      <span class="win-ico"><svg viewBox="0 0 10 7" width="20" height="14" aria-hidden="true" focusable="false"
+          shape-rendering="crispEdges">
+          <path fill="#5b2a86" d="M0 0h4v1h6v6H0z" />
+          <path fill="#ff8ac9" d="M1 1h3v1H1z" />
+          <path fill="#ffd1ec" d="M1 2h8v4H1z" />
+        </svg></span>
+      <span class="win-title">PARADAI.HTML — LEYLA OS</span>
+      <span class="win-btns"><span class="wbtn" aria-hidden="true">_</span><span class="wbtn"
+          aria-hidden="true">□</span><a class="wbtn" href="../index.html#projects"
+          aria-label="Close the case and go back to projects">×</a></span>
+    </div>
+
+    <article class="case-body">
+      <header class="hero">
+        <div class="hero-text">
+          <p class="eyebrow">№ 002. PARADAI.HTML</p>
+          <h1>Paradai</h1>
+          <p class="tagline">An online store concept for a Thai craft chocolate brand. Not the official Paradai site</p>
+          <div class="badges"><span class="badge t-concept">Concept</span><span class="badge s-done">Pitched to the brand</span></div>
+          <dl class="facts">
+            <div>
+              <dt>Role</dt>
+              <dd>Design, UX and Framer build</dd>
+            </div>
+            <div>
+              <dt>Tools</dt>
+              <dd>Framer, React, TypeScript, Framer Motion, Canvas</dd>
+            </div>
+          </dl>
+          <div class="cta">
+            <a class="btn btn-big" href="https://lunichka.github.io/paradai-site/" target="_blank" rel="noopener">Live site ↗ <span class="vh">(new tab)</span></a>
+          </div>
+        </div>
+        <div class="hero-media">
+          <figure class="shot dev-desktop">
+            <a class="zoom" href="../assets/projects/paradai/hero.webp" aria-label="Open large: Concept hero: Paradai logo, chocolate bar and cocoa beans"><span class="dev-frame"><img
+                  src="../assets/projects/paradai/hero.webp" alt="Concept hero: Paradai logo, chocolate bar and cocoa beans" width="2048" height="1036" loading="lazy" decoding="async"></span></a>
+          </figure>
+        </div>
+      </header>
+
+      <section class="cs" id="context" aria-labelledby="context-h">
+        <h2 id="context-h"><span class="cs-n">01</span> Context and goals</h2>
+        <p>Paradai is a Thai bean-to-bar craft chocolate brand: from the cocoa bean on a family farm in Phuket to the bar. Shops in Bangkok and Phuket.</p>
+        <p>This is a concept, not the official site: I made it on my own initiative and pitched it to the brand. Texts, photos and contacts come from Paradai’s public sources.</p>
+      </section>
+
+      <section class="cs" id="challenge" aria-labelledby="challenge-h">
+        <h2 id="challenge-h"><span class="cs-n">02</span> Challenge</h2>
+        <p>Show the brand as vividly as its illustrated packaging and let people buy chocolate online: a catalog, product pages, a cart and a way to build your own box of bonbons.</p>
+      </section>
+
+      <section class="cs" id="concept" aria-labelledby="concept-h">
+        <h2 id="concept-h"><span class="cs-n">03</span> Concept and visual style</h2>
+        <p>A warm cream-and-beige palette with chocolate-brown text, big dense lowercase headlines and photos framed as polaroids. The site stays calm so the bright illustrated packaging does the talking.</p>
+      </section>
+
+      <section class="cs" id="ux" aria-labelledby="ux-h">
+        <h2 id="ux-h"><span class="cs-n">04</span> Key UX/UI decisions</h2>
+        <ol class="ux">
+          <li>
+            <h3>Product page</h3>
+            <p>A gallery with thumbnail navigation and breadcrumbs, so you always know where you are in the catalog.</p>
+          </li>
+          <li>
+            <h3>Bonbon box builder</h3>
+            <p>The customer fills their own box right in the catalog, and the cart slides in from the side instead of taking them away from the page.</p>
+          </li>
+          <li>
+            <h3>A story told through motion</h3>
+            <p>The Bean-to-Bar timeline and “Our story” section unfold with tilted scroll animations.</p>
+          </li>
+          <li>
+            <h3>Considerate motion</h3>
+            <p>Animations respect the system “reduce motion” setting (useReducedMotion).</p>
+          </li>
+        </ol>
+      </section>
+
+      <section class="cs" id="screens" aria-labelledby="screens-h">
+        <h2 id="screens-h"><span class="cs-n">05</span> Screens, mockups and responsive layout</h2>
+        <div class="gallery g-product">
+          <figure class="shot dev-desktop" style="--span:12">
+            <a class="zoom" href="../assets/projects/paradai/bonbons.webp" aria-label="Open large: Bonbon box builder: flavour picker and a 9-piece box"><span class="dev-frame"><img
+                  src="../assets/projects/paradai/bonbons.webp" alt="Bonbon box builder: flavour picker and a 9-piece box" width="2048" height="1028" loading="lazy" decoding="async"></span></a>
+            <figcaption>Bonbon box builder</figcaption>
+          </figure>
+          <figure class="shot dev-desktop" style="--span:6">
+            <a class="zoom" href="../assets/projects/paradai/shop.webp" aria-label="Open large: Catalog with categories"><span class="dev-frame"><img
+                  src="../assets/projects/paradai/shop.webp" alt="Catalog with categories" width="2048" height="1030" loading="lazy" decoding="async"></span></a>
+            <figcaption>Catalog</figcaption>
+          </figure>
+          <figure class="shot dev-desktop" style="--span:6">
+            <a class="zoom" href="../assets/projects/paradai/product.webp" aria-label="Open large: Product page with breadcrumbs and an Add to cart button"><span class="dev-frame"><img
+                  src="../assets/projects/paradai/product.webp" alt="Product page with breadcrumbs and an Add to cart button" width="2048" height="1031" loading="lazy" decoding="async"></span></a>
+            <figcaption>Product page</figcaption>
+          </figure>
+          <figure class="shot dev-desktop" style="--span:6">
+            <a class="zoom" href="../assets/projects/paradai/story.webp" aria-label="Open large: Brand story: the family farm in Phuket"><span class="dev-frame"><img
+                  src="../assets/projects/paradai/story.webp" alt="Brand story: the family farm in Phuket" width="2046" height="1027" loading="lazy" decoding="async"></span></a>
+            <figcaption>Brand story</figcaption>
+          </figure>
+          <figure class="shot dev-desktop" style="--span:6">
+            <a class="zoom" href="../assets/projects/paradai/workshop.webp" aria-label="Open large: Workshop gallery as polaroids"><span class="dev-frame"><img
+                  src="../assets/projects/paradai/workshop.webp" alt="Workshop gallery as polaroids" width="2048" height="1032" loading="lazy" decoding="async"></span></a>
+            <figcaption>Workshop: polaroid gallery</figcaption>
+          </figure>
+          <figure class="shot dev-desktop" style="--span:6">
+            <a class="zoom" href="../assets/projects/paradai/mission.webp" aria-label="Open large: Brand mission and the farmer"><span class="dev-frame"><img
+                  src="../assets/projects/paradai/mission.webp" alt="Brand mission and the farmer" width="2048" height="1037" loading="lazy" decoding="async"></span></a>
+            <figcaption>Mission</figcaption>
+          </figure>
+          <figure class="shot dev-desktop" style="--span:6">
+            <a class="zoom" href="../assets/projects/paradai/footer.webp" aria-label="Open large: Footer with navigation and contacts"><span class="dev-frame"><img
+                  src="../assets/projects/paradai/footer.webp" alt="Footer with navigation and contacts" width="2048" height="1024" loading="lazy" decoding="async"></span></a>
+            <figcaption>Footer</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="cs" id="build" aria-labelledby="build-h">
+        <h2 id="build-h"><span class="cs-n">06</span> Build</h2>
+        <ul class="impl">
+          <li>Components: product page, “Our story”, Bean-to-Bar timeline, shop with the box builder and cart, collection grid.</li>
+          <li>ScentVolatilityTimeline: a flavour-release chart drawn on HTML5 Canvas.</li>
+          <li>Found a Framer-specific bug: Framer passes colours as rgba(), which made createLinearGradient fail silently. The fix was to draw with globalAlpha instead.</li>
+        </ul>
+      </section>
+    </article>
+
+    <nav class="case-nav" aria-label="Other projects">
+      <a class="cn prev" href="artem-nazarov.html" rel="prev"><span class="cn-k">← Previous</span><span class="cn-t">Artem Nazarov Reads</span></a>
+      <a class="cn all" href="../index.html#projects"><span class="cn-k">PROJECTS.DIR</span><span class="cn-t">All projects</span></a>
+      <a class="cn next" href="sonya-eyvazova.html" rel="next"><span class="cn-k">Next →</span><span class="cn-t">Sonya Eyvazova</span></a>
+    </nav>
+    <footer class="win-status">PARADAI.HTML: 6 sections</footer>
+  </main>
+
+  <dialog class="lightbox" aria-label="Image viewer"><button type="button" class="wbtn lb-close"
+      aria-label="Close">×</button><img alt=""></dialog>
+  <script src="../js/mode.js"></script>
+  <script src="../js/case.js"></script>
+</body>
+
+</html>
